@@ -1,0 +1,8 @@
+ 
+psycopg2-binary
+python-dotenv
+ 
+fastapi
+uvicorn[standard]
+sqlite3-bro  # optional helper for SQLite
+pydantic
